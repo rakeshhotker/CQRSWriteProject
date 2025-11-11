@@ -1,0 +1,72 @@
+# Build results
+bin/
+obj/
+out/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Visual Studio Code
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# .NET artifacts
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# NuGet
+*.nupkg
+**/packages/*
+!**/packages/build/
+.nuget/
+*.snupkg
+
+# Logs
+*.log
+logs/
+
+# Secrets
+*.pfx
+*.snk
+appsettings.Development.json
+appsettings.Local.json
+appsettings.*.local.json
+secrets.json
+
+# User-specific files
+*.local
+*.userprefs
+
+# Azure Functions local files
+local.settings.json
+
+# Resharper
+_ReSharper*/
+*.[Rr]e[Ss]harper
+*.DotSettings.user
+
+# Rider
+.idea/
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Generated files
+Generated/
+*.g.cs
+*.generated.cs
+
+# Coverage
+*.coverage
+*.coveragexml
+coverage-results/
+Tes
